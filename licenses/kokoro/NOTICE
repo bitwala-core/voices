@@ -1,0 +1,26 @@
+The maintainers of https://github.com/bitwala-core/voices converted duration_predictor.pte,
+synthesizer.pte and af_bella.bin from the files of Kokoro-82M.
+
+The files of this pack and their licences:
+
+- duration_predictor.pte and synthesizer.pte: Kokoro-82M. Apache-2.0, in LICENSE.
+- af_heart.bin, af_bella.bin and am_michael.bin: voices of Kokoro-82M. Apache-2.0, in LICENSE.
+- lexicon.json: the English lexicon of Phonemis, from the dictionaries of misaki. Apache-2.0, in
+  LICENSE.
+- phonemizer_en_us.pte: the neural phonemizer of Phonemis. MIT, in LICENSE-Phonemis.
+- tags.json: a part-of-speech tagger that the maintainers of https://github.com/bitwala-core/voices
+  made. It holds the probabilities of the tags and of the 10000 most frequent words, and no sentence
+  of a book.
+
+The sources of tags.json and their licences:
+
+- The method of create_tagger.py of Phonemis. MIT, in LICENSE-Phonemis.
+- spaCy 3.8.11 of Explosion, with its English model en_core_web_sm 3.8.0, gave the tags. MIT.
+- The text of 16 books in the public domain. Each author died before 1950:
+  Pride and Prejudice by Jane Austen; Moby-Dick by Herman Melville; Great Expectations by Charles
+  Dickens; The Adventures of Sherlock Holmes by Arthur Conan Doyle; Dracula by Bram Stoker; The
+  Picture of Dorian Gray by Oscar Wilde; The Age of Innocence by Edith Wharton; The Call of the
+  Wild by Jack London; The Time Machine by H. G. Wells; Walden by Henry David Thoreau; On the
+  Origin of Species by Charles Darwin; The Great Gatsby by F. Scott Fitzgerald; Anne of Green
+  Gables by L. M. Montgomery; The Secret Garden by Frances Hodgson Burnett; The Adventures of Tom
+  Sawyer by Mark Twain; The Wonderful Wizard of Oz by L. Frank Baum.

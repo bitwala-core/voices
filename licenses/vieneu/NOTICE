@@ -1,0 +1,3 @@
+The maintainers of https://github.com/bitwala-core/voices converted the model files of this pack.
+The maintainers of https://github.com/bitwala-core/voices changed sea_g2p.bin of sea-g2p 0.10.0: it
+keeps only the Vietnamese and English parts.

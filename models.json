@@ -1,0 +1,262 @@
+{
+  "packs": [
+    {
+      "id": "kokoro-en-us-coreml",
+      "version": 3,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "duration_predictor.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.duration_predictor.pte"
+        },
+        {
+          "name": "synthesizer.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.synthesizer.pte"
+        },
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.lexicon.json"
+        },
+        {
+          "name": "phonemizer_en_us.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.phonemizer_en_us.pte"
+        },
+        {
+          "name": "af_heart.bin",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.af_heart.bin"
+        },
+        {
+          "name": "af_bella.bin",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.af_bella.bin"
+        },
+        {
+          "name": "am_michael.bin",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.am_michael.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.NOTICE"
+        },
+        {
+          "name": "tags.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-coreml.3.tags.json"
+        }
+      ]
+    },
+    {
+      "id": "kokoro-en-us-int8",
+      "version": 3,
+      "platform": "android",
+      "files": [
+        {
+          "name": "duration_predictor.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.duration_predictor.pte"
+        },
+        {
+          "name": "synthesizer.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.synthesizer.pte"
+        },
+        {
+          "name": "lexicon.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.lexicon.json"
+        },
+        {
+          "name": "phonemizer_en_us.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.phonemizer_en_us.pte"
+        },
+        {
+          "name": "af_heart.bin",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.af_heart.bin"
+        },
+        {
+          "name": "af_bella.bin",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.af_bella.bin"
+        },
+        {
+          "name": "am_michael.bin",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.am_michael.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.LICENSE"
+        },
+        {
+          "name": "LICENSE-Phonemis",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.LICENSE-Phonemis"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.NOTICE"
+        },
+        {
+          "name": "tags.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/kokoro-en-us-int8.3.tags.json"
+        }
+      ]
+    },
+    {
+      "id": "vieneu-vi-fp16",
+      "version": 3,
+      "platform": "android",
+      "files": [
+        {
+          "name": "vieneu_lm.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.vieneu_lm.pte"
+        },
+        {
+          "name": "moss_decoder_cpu_fp16.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.moss_decoder_cpu_fp16.pte"
+        },
+        {
+          "name": "vieneu_config.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.vieneu_config.json"
+        },
+        {
+          "name": "vieneu_voices.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.vieneu_voices.json"
+        },
+        {
+          "name": "vieneu_tokenizer.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.vieneu_tokenizer.json"
+        },
+        {
+          "name": "sea_g2p.bin",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.sea_g2p.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "vieneu-vi-fp16",
+      "version": 3,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "vieneu_lm.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.vieneu_lm.pte"
+        },
+        {
+          "name": "moss_decoder_coreml_fp16.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.moss_decoder_coreml_fp16.pte"
+        },
+        {
+          "name": "vieneu_config.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.vieneu_config.json"
+        },
+        {
+          "name": "vieneu_voices.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.vieneu_voices.json"
+        },
+        {
+          "name": "vieneu_tokenizer.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.vieneu_tokenizer.json"
+        },
+        {
+          "name": "sea_g2p.bin",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.sea_g2p.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-fp16.3.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "vieneu-vi-int8",
+      "version": 3,
+      "platform": "android",
+      "files": [
+        {
+          "name": "vieneu_lm.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.vieneu_lm.pte"
+        },
+        {
+          "name": "moss_decoder_cpu_fp16.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.moss_decoder_cpu_fp16.pte"
+        },
+        {
+          "name": "vieneu_config.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.vieneu_config.json"
+        },
+        {
+          "name": "vieneu_voices.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.vieneu_voices.json"
+        },
+        {
+          "name": "vieneu_tokenizer.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.vieneu_tokenizer.json"
+        },
+        {
+          "name": "sea_g2p.bin",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.sea_g2p.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.NOTICE"
+        }
+      ]
+    },
+    {
+      "id": "vieneu-vi-int8",
+      "version": 3,
+      "platform": "ios",
+      "files": [
+        {
+          "name": "vieneu_lm.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.vieneu_lm.pte"
+        },
+        {
+          "name": "moss_decoder_coreml_fp16.pte",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.moss_decoder_coreml_fp16.pte"
+        },
+        {
+          "name": "vieneu_config.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.vieneu_config.json"
+        },
+        {
+          "name": "vieneu_voices.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.vieneu_voices.json"
+        },
+        {
+          "name": "vieneu_tokenizer.json",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.vieneu_tokenizer.json"
+        },
+        {
+          "name": "sea_g2p.bin",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.sea_g2p.bin"
+        },
+        {
+          "name": "LICENSE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.LICENSE"
+        },
+        {
+          "name": "NOTICE",
+          "url": "https://github.com/bitwala-core/voices/releases/download/v1/vieneu-vi-int8.3.NOTICE"
+        }
+      ]
+    }
+  ]
+}
