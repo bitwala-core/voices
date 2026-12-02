@@ -1,0 +1,14 @@
+The maintainers of https://github.com/bitwala-core/voices changed no file of this pack.
+
+The files of this pack and their licences:
+
+- phonemizer_pt.pte: the neural phonemizer of Portuguese in Phonemis. Phonemis reads Brazilian
+  Portuguese with it. Apache-2.0, in LICENSE. The code of Phonemis is MIT, in LICENSE-Phonemis.
+- pf_dora.bin and pm_santa.bin: voices of Kokoro-82M. Apache-2.0, in LICENSE.
+
+phonemizer_pt.pte and the voices come from the Hugging Face repository
+software-mansion/Kokoro-82M-ExecuTorch, at the tag v0.10.0. Software Mansion states Apache-2.0 for
+that repository.
+
+This pack holds no model file. It reads with the model pack of its platform: kokoro-model-coreml on
+iOS, or kokoro-model-int8 on Android. That pack has its own NOTICE.

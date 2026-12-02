@@ -1,0 +1,30 @@
+The files of this pack and their licences:
+
+- lexicon.json: the British English lexicon of Phonemis. Phonemis made it from the gold and silver
+  pronunciation dictionaries of misaki by hexgrad. Apache-2.0, in LICENSE.
+- phonemizer_en_gb.pte: the neural phonemizer of British English in Phonemis. Apache-2.0, in
+  LICENSE. The code of Phonemis is MIT, in LICENSE-Phonemis.
+- tags.json: a part-of-speech tagger that the maintainers of https://github.com/bitwala-core/voices
+  made. It holds the probabilities of the tags and of the 10000 most frequent words, and no sentence
+  of a book. Apache-2.0, in LICENSE.
+- bf_emma.bin and bm_daniel.bin: voices of Kokoro-82M. Apache-2.0, in LICENSE.
+
+lexicon.json, phonemizer_en_gb.pte and the voices come from the Hugging Face repository
+software-mansion/Kokoro-82M-ExecuTorch, at the tag v0.10.0. Software Mansion states Apache-2.0 for
+that repository.
+
+The sources of tags.json and their licences:
+
+- The method of create_tagger.py of Phonemis. MIT, in LICENSE-Phonemis.
+- spaCy 3.8.11 of Explosion, with its English model en_core_web_sm 3.8.0, gave the tags. MIT.
+- The text of 16 books in the public domain. Each author died before 1950:
+  Pride and Prejudice by Jane Austen; Moby-Dick by Herman Melville; Great Expectations by Charles
+  Dickens; The Adventures of Sherlock Holmes by Arthur Conan Doyle; Dracula by Bram Stoker; The
+  Picture of Dorian Gray by Oscar Wilde; The Age of Innocence by Edith Wharton; The Call of the
+  Wild by Jack London; The Time Machine by H. G. Wells; Walden by Henry David Thoreau; On the
+  Origin of Species by Charles Darwin; The Great Gatsby by F. Scott Fitzgerald; Anne of Green
+  Gables by L. M. Montgomery; The Secret Garden by Frances Hodgson Burnett; The Adventures of Tom
+  Sawyer by Mark Twain; The Wonderful Wizard of Oz by L. Frank Baum.
+
+This pack holds no model file. It reads with the model pack of its platform: kokoro-model-coreml on
+iOS, or kokoro-model-int8 on Android. That pack has its own NOTICE.

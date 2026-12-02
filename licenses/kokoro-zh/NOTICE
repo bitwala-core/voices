@@ -1,0 +1,25 @@
+The maintainers of https://github.com/bitwala-core/voices changed no file of this pack.
+
+The files of this pack and their licences:
+
+- lexicon.json: the Mandarin lexicon of Phonemis. It holds the phonemes of misaki for each Han
+  character and phrase of the dictionaries of pypinyin. misaki is by hexgrad, under Apache-2.0, in
+  LICENSE. pypinyin is by mozillazg and 闲耘, under MIT, in LICENSE-pypinyin.
+- segmenter.json: the word segmenter of Phonemis for Mandarin. It holds the default dictionary and
+  the HMM probabilities of jieba by Sun Junyi. jieba is under MIT, in LICENSE-jieba.
+- zf_xiaobei.bin, zf_xiaoyi.bin, zm_yunjian.bin, zm_yunxi.bin, zm_yunxia.bin and zm_yunyang.bin:
+  voices of Kokoro-82M. Apache-2.0, in LICENSE.
+
+Phonemis cuts the text into words with segmenter.json. It reads each word in lexicon.json. The code
+of Phonemis is MIT, in LICENSE-Phonemis.
+
+lexicon.json, segmenter.json and the voices come from the Hugging Face repository
+software-mansion/Kokoro-82M-ExecuTorch, at the tag v0.11.0. Software Mansion states Apache-2.0 for
+that repository. THIRD_PARTY_NOTICES.md of Phonemis gives the sources of lexicon.json and
+segmenter.json. LICENSE-jieba is the file LICENSE of the repository https://github.com/fxsjy/jieba,
+at the commit 67fa2e36e72f69d9134b8a1037b83fbb070b9775. LICENSE-pypinyin is a file of the
+repository https://github.com/software-mansion-labs/Phonemis, at the commit
+5ec260e33127de044bda7147f52cea27a7e2e491.
+
+This pack holds no model file. It reads with the model pack of its platform: kokoro-model-coreml on
+iOS, or kokoro-model-int8 on Android. That pack has its own NOTICE.
