@@ -1,0 +1,9 @@
+The maintainers of https://github.com/bitwala-core/voices converted duration_predictor.pte and
+synthesizer.pte from the files of Kokoro-82M.
+
+The files of this pack and their licences:
+
+- duration_predictor.pte and synthesizer.pte: Kokoro-82M. Apache-2.0, in LICENSE.
+
+This pack holds the shared model of the Kokoro language packs of its platform. Each language pack
+holds its front end and its voices. Each language pack has its own NOTICE.

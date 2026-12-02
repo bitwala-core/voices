@@ -1,0 +1,17 @@
+The maintainers of https://github.com/bitwala-core/voices exported duration_predictor.pte and
+synthesizer.pte from the PyTorch weights finetunes/kokoro_german_converted.pth. These weights are a
+fine-tune of Kokoro-82M for German. For the export, the maintainers renamed the keys of the weight
+norms. They changed no value.
+
+The files of this pack and their licences:
+
+- duration_predictor.pte and synthesizer.pte: the German fine-tune of Kokoro-82M. Apache-2.0, in
+  LICENSE. The card of the repository names no author of the fine-tune.
+- phonemizer_de.pte: the neural phonemizer of German in Phonemis. Apache-2.0, in LICENSE. The code
+  of Phonemis is MIT, in LICENSE-Phonemis.
+- df_anna.bin: the voice af_heart of Kokoro-82M, with the name of the registry. Apache-2.0, in
+  LICENSE.
+
+The weights, phonemizer_de.pte and df_anna.bin come from the Hugging Face repository
+software-mansion/Kokoro-82M-ExecuTorch, at the tag v0.10.0. Software Mansion states Apache-2.0 for
+that repository.
